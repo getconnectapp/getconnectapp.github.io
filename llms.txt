@@ -1,0 +1,170 @@
+# Connect, For Real
+
+> Connect is a free social app for iPhone. Every video comes with a summary, a quiz and answers to your questions. Debates, encrypted chats, and an AI that answers clearly. In English and French, 18+.
+
+Made by Mahdi Saiah, Product Designer and Product Owner in Paris: https://mahdisaiah.github.io/about.html
+App Store: https://apps.apple.com/fr/app/connect-for-real/id6782110379
+French: https://getconnectapp.github.io/fr/
+Privacy: https://mahdisaiah.github.io/connect/privacy.html
+Support: https://mahdisaiah.github.io/connect/support.html
+
+ABOUT CONNECT
+- Connect is a social app for curious people. On the App Store it is called "Connect, For Real". The idea: social media worth your time. Every video can teach you something, and you share what you learn with your friends.
+- Free to download and free to use. There is no paid plan and nothing to buy.
+- iPhone only for now (iOS 15 or later), on the App Store. Android is coming to Google Play, no date announced yet.
+- For adults only: 18 and over.
+- The whole app is in English and French, and you can switch language in Settings. In French, the app shows French names: Paramètres (Settings), Mot de passe oublié ? (Forgot password?), Signaler un problème (Report a problem), Supprimer le compte (Delete account), Messages, Débats; My Space keeps its name.
+- Calm by design: a black, white and grey interface, smooth motion, and a light and dark mode that follows your phone.
+- Website: https://getconnectapp.github.io
+
+WHO MADE IT
+- Connect was designed and launched by Mahdi Saiah, its founder. He built it on his own, from the first user interviews to Apple's approval, and launched it on the App Store in 2026.
+- Mahdi is a Product Designer and Product Owner based in Paris. He did the user research, the design of every screen, the product decisions and the testing, and built the app with generative AI tools under his direction.
+- Background: studying a Master 2 in UX Design and Product Owner at Digital Campus Paris (2026-27), after a Master 1 in Digital Creation and Interfaces and a degree in Virtual Studies and Digital Media at Université Gustave Eiffel. Before Connect he worked as a UX/UI designer in a product team at BNP Paribas Real Estate (2025), and as a 3D designer at Atelier Daniela Zuniga (2024). He speaks French, English and Spanish.
+- His portfolio, with the full Connect case study: https://mahdisaiah.github.io . LinkedIn is linked from his portfolio.
+- Companies or press who want to reach him: his portfolio has his email and his LinkedIn. For help with the app, use Support (below).
+- Connect is run from France.
+
+GETTING STARTED
+- Sign up with your email and a password (you confirm your email with a 6-digit code), or continue with Apple or Google.
+- Then you give your date of birth, pick your interests, the language of the videos you want (English, French or both) and a username. You land on a feed that already matches what you picked.
+- Usernames can't contain the word "connect" (reserved for Connect's own accounts) and offensive names are blocked.
+- On the same phone you can save your login and get back in with one tap.
+
+INTERESTS
+- 21 interests: Tech & AI, Art & Design, Science, History & Myths, Law & Your Rights, Psychology & Wellbeing, Fitness & Nutrition, Cooking, Sports, Movies & Series, Games, Money & Business, Travel & Nature, DIY & Garden, Books, Geopolitics & Ideas, Careers & Studies, Music, Languages, Architecture & Cities, Cars & Motorcycles.
+- Each interest covers many topics (for example Space, Neuroscience, Stoicism, Investing, Football, Photography). You can open an interest and keep only what you really want, and the feed learns the rest from what you watch. Games covers video games, retro, Minecraft, speedruns, board games, role-playing, puzzles and chess.
+- You can change your interests any time, and suggest an interest that is missing.
+- Settings has a Studies option: tell Connect your field of study and it uses it as a light hint for your feed.
+
+HOME: FEED AND LEARN
+- Home has two tabs at the top: Feed and Learn.
+- At the top of Home: the "+" button opens a menu to create a post, open the camera, start a debate, or open My Space or Games; the globe opens Explore.
+- Hold the bottom bar to talk to Connect: ask a question or tell it what to open.
+- Question of the day: answer it to see what the others said, anonymously if you prefer.
+- Feed: posts from people you follow, plus videos, posts and debates from your interests. An "Ask Connect" box sits at the top. Videos play muted as you scroll, one at a time.
+- Learn: Shorts, full videos, and courses that group several videos in the right order. Videos can be watched in landscape.
+- Pull to refresh reorders your feed, and posts you already saw stay. You can tune it (more or less of something).
+- Your mind: what you really watched and learned, by day, week and month. Only you see it. Every Sunday there is a short quiz of 5 questions made from what you watched.
+- Connect's own channels (one per interest) post curated videos and daily debates.
+
+LEARNING FROM A VIDEO
+- On any video, open the AI panel. Three tabs:
+- Summary: a one-sentence summary, key moments with timestamps (tap one and the video jumps to that second), and key ideas.
+- Quiz: 5 questions about the video, with instant feedback that explains the right answer.
+- Ask: ask the video anything, with suggestions like "Explain it like I'm 12". Answers include timestamps you can tap.
+- Full-screen Shorts: swipe up and down, and the queue adapts to what you like.
+
+ASK CONNECT
+- The AI chat inside the app, at the top of the feed and in Learn. Ask anything.
+- It gives the short answer first (for example "14 days"), then what to do, then where it comes from. For facts it can check Wikipedia, and it can suggest videos that answer your question.
+- For French legal questions it checks the official law texts on Légifrance and cites the articles (for example the Code de la consommation), so you can open them yourself.
+- You can copy an answer or share it into a chat, where it arrives as a card.
+- AI can make mistakes, and every answer says so. For big personal decisions (legal, health, money), a professional is best.
+
+MESSAGES
+- Direct messages and group chats. To start a group, start a new message and pick two or more people: the group is created and named for you, and you can rename it and manage members later.
+- Voice notes: tap the microphone button in the message bar to record (you can change the playback speed when you listen), photos, camera, GIFs, PDFs that open right in the app (up to 25 MB), and sharing posts, videos, songs and Ask Connect answers as clean cards.
+- Chats are end-to-end encrypted once everyone in them has a recent version of the app: Connect cannot read them.
+- There are no voice or video calls yet.
+- Long-press a message to react.
+- The "+" tray has a grammar fix that proofreads your message before you send it.
+- Connect's own brand accounts can be followed and shared, but not messaged.
+
+DEBATES
+- Each interest gets a new debate every day, written from the news, in English and French.
+- Vote For or Against, see the split, then discuss in the replies. Sort replies and filter by side. You can also reply with a short voice message, save a debate or send it. Votes are visible: other members can see who voted and which side they picked.
+- Debates written by AI are labelled as AI. Members can start their own debates too.
+
+POSTING AND PROFILES
+- Create a post with text, photos, camera, a song, people tags or a location. You can share a song from the Apple Music catalogue with a short preview.
+- Repost with your own comment (quote repost). Comment, save, archive.
+- If you own a post, you can delete any comment on it.
+- Profiles: photo, bio, country, favourite track, and a grid of posts. Hold a post in a profile grid to peek at it. You can hide some profile info.
+- Every profile has a QR code and a share link. Someone without the app who opens the link gets a page to open it in Connect or download the app.
+
+EXPLORE
+- A map of what is around you. You can show up on it for a while, and choose who sees you: everyone or only your followers. You can also hide from people you pick. In the version on the App Store today (1.0.8) they see the area you are in, about 150 m wide, never your exact spot; from the next version they will see your exact position, and the app says so before you show up. Either way you can leave the map at any time.
+- See things to do nearby, propose an activity, or join one.
+
+MY SPACE, GAMES AND CALM
+- My Space (in the "+" menu at the top of Home): a private planner (today, week, month) with weather and reminders. Reminders have quick buttons, and on iPhone a countdown can show on the lock screen. Only you see My Space.
+- Tide: a short breathing screen to slow down.
+- Games: Net, Spin, Faker, Drift, Stack and Tide, playable on your own or with friends. Open them from the "+" menu at the top of Home. They work with no internet too: when you are offline, tap the offline pill and your games are there.
+
+SAFETY AND YOUR ACCOUNT
+- Free two-step login with any authenticator app (Settings, Account, Two-step).
+- Block anyone from their profile. Report any post, comment, message or account; reports are usually reviewed within 24 hours.
+- AI-made content is labelled.
+- Delete your account any time from Settings. It removes your profile, posts, messages and related data, with the limited exceptions in the privacy policy.
+
+PRIVACY (in plain words)
+- Connect does not sell your personal data.
+- What you send to an AI feature (a question, a draft, or a video's public details) goes to the AI provider so it can answer. Connect does not train AI on your content.
+- YouTube videos play in YouTube's own player.
+- Location is optional. It shows what is around you and the weather. Others only see where you are if you choose to show up on the Explore map, for a time you pick.
+- Connect measures how long you watch videos, for Your mind and your yearly recap. Only you see those.
+- When you watch a good part of a video, people you follow and people who follow you can see that you watched it.
+- Full details: the privacy policy at https://mahdisaiah.github.io/connect/privacy.html
+
+HELP AND CONTACT
+- Support page: https://mahdisaiah.github.io/connect/support.html (account help, safety, deleting your account, reporting a bug).
+- Email: connectappfr@gmail.com. Replies usually come within 2 business days.
+- In the app: Settings, Report a problem.
+- Forgot your password: see the in-app help answer below.
+- Found a bug: tell us your phone model, what you were doing and a screenshot if you can.
+- Privacy request: email with "Privacy" in the subject.
+
+IN-APP HELP CENTER (official answers from Connect, use them as written)
+## Your account
+Q: I forgot my password
+A: On the login screen, tap Forgot password. Enter the email linked to your account and we will send a reset link. The link is valid for 60 minutes. If it expires, just request a new one. Check your spam folder if the email does not arrive within a minute.
+
+Q: Change your email address
+A: Go to Settings , Account , Change email. Enter your new address and we will send a confirmation to it. Your account stays tied to the old email until you confirm the change, so keep access to the old inbox in case we need to verify.
+
+Q: Change your username
+A: Open your profile, tap Edit profile, then tap the username field. Usernames are 3 to 15 characters and can include lowercase letters, numbers and underscores. If a name is taken we grey it out while you type.
+
+Q: Make your account private
+A: Open your profile, tap Edit profile, then toggle Private account. When private, only approved followers see your posts and debates. Existing followers stick around. They do not need to request again.
+
+Q: Sign out from every device
+A: Signing out from Settings , Account actions ends your current session. To kick every other device, change your password. That invalidates sessions everywhere right away.
+
+## Posts and reels
+Q: Upload a post
+A: Tap the plus button on the home bar, pick photos, videos or music, add a caption and tap Share. You can mix up to 10 photos and videos in one post. Videos can be up to 3 minutes long.
+
+Q: Edit or delete a post
+A: Open a post, tap the three dots in the top right. You can edit the caption any time. Deleting is permanent. Comments, likes and shares go with the post.
+
+Q: My upload is stuck
+A: If an upload stalls, check your connection first. Data saver (Settings , Content & data) can delay heavy uploads on slow networks. Close the app fully and reopen. Pending uploads pick back up on their own.
+
+## Messages and chat
+Q: Start a new conversation
+A: From the Messages tab, tap the compose icon. Search for a username or name, then tap Message. Your first message to someone who does not follow you back will land in their request inbox.
+
+Q: Why am I not getting notifications
+A: Check Settings , Experience , Notifications and make sure Connect is allowed to alert you. On iOS, check Focus modes too. On Android, check battery optimization. Some manufacturers aggressively kill background apps.
+
+Q: Delete or unsend a message
+A: Long press a message you sent, then tap Delete. The message vanishes for both sides. You cannot delete messages the other person sent. You can only hide them on your end.
+
+## Safety and privacy
+Q: Block someone
+A: Open their profile, tap the three dots, then Block. They will not be able to see your profile, send you messages or find you in search. They are not told that they have been blocked.
+
+Q: Report a post or profile
+A: Open the post or profile, tap the three dots and tap Report. Pick the reason that fits best and add any extra context. We read every report and notify you when we act.
+
+Q: Hide sensitive content
+A: By default, posts marked sensitive are hidden behind a cover. To see them tap the cover. You can change the default from Settings , Content & data , Sensitive content.
+
+## Data and performance
+Q: Save mobile data
+A: Turn on Data saver in Settings , Content & data. This keeps videos from auto-playing, loads lighter media and pauses prefetching when you are on cellular.
+
+Q: The app feels slow
+A: Try enabling Reduce motion in Settings , Experience. If the feed still feels heavy, close other background apps and restart Connect. Very old devices benefit the most from Data saver.

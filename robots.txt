@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://getconnectapp.github.io/sitemap.xml
