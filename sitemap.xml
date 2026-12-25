@@ -11,6 +11,7 @@
     <image:image><image:loc>https://getconnectapp.github.io/media/connect-app-debate-en.webp</image:loc></image:image>
     <image:image><image:loc>https://getconnectapp.github.io/media/connect-app-question-of-the-day-en.webp</image:loc></image:image>
     <image:image><image:loc>https://getconnectapp.github.io/media/connect-app-your-mind-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://getconnectapp.github.io/media/mahdi-saiah-founder-of-connect.jpg</image:loc></image:image>
   </url>
   <url><loc>https://getconnectapp.github.io/fr/</loc><lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://getconnectapp.github.io/"/>
@@ -23,5 +24,6 @@
     <image:image><image:loc>https://getconnectapp.github.io/media/connect-app-debate-fr.webp</image:loc></image:image>
     <image:image><image:loc>https://getconnectapp.github.io/media/connect-app-question-of-the-day-fr.webp</image:loc></image:image>
     <image:image><image:loc>https://getconnectapp.github.io/media/connect-app-your-mind-fr.webp</image:loc></image:image>
+    <image:image><image:loc>https://getconnectapp.github.io/media/mahdi-saiah-founder-of-connect.jpg</image:loc></image:image>
   </url>
 </urlset>
