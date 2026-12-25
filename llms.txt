@@ -1,6 +1,6 @@
 # Connect, For Real
 
-> Connect is a free social app for iPhone. Every video comes with a summary, a quiz and answers to your questions. Debates, encrypted chats, and an AI that answers clearly. In English and French, 18+.
+> Connect is a free social app for iPhone. Every video comes with a summary, a quiz and answers to your questions. In English and French, 18+.
 
 Made by Mahdi Saiah, Product Designer and Product Owner in Paris: https://mahdisaiah.github.io/about.html
 App Store: https://apps.apple.com/fr/app/connect-for-real/id6782110379
